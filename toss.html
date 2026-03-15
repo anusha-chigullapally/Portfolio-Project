@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toss Game</title>
+    <style>
+        body{
+            background: linear-gradient(45deg,red, green, blue, yellow);
+            height: 100vh;
+            text-align: center;
+            color: white;
+        }
+        img{
+            background: transparent;
+            overflow: hidden;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+        }
+        button{
+            height: 35px;
+            width: 70px;
+            border-radius: 10px;
+            background-color: antiquewhite;
+            font-weight: bold;
+
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+    <h2>Simple Toss Game</h2>
+    <img src="rupee.jpg" height="100px" width="100px">
+    <br>
+    <br>
+
+    <button id="headsBtn">Heads</button>
+    <button id="tailsBtn">Tails</button>
+    </body>
+    <h3 id="result"></h3>
+    <script>
+const headsBtn = document.getElementById("headsBtn");
+const tailsBtn = document.getElementById("tailsBtn");
+const resultText = document.getElementById("result");
+
+// function to play toss
+function playGame(userChoice) {
+
+    const toss = Math.random() < 0.5 ? "Heads" : "Tails";
+
+    if (userChoice === toss) {
+        resultText.innerText = "You chose " + userChoice + 
+                               " | Toss result: " + toss + 
+                               " 🎉 You Win!";
+    } else {
+        resultText.innerText = "You chose " + userChoice + 
+                               " | Toss result: " + toss + 
+                               " 😢 You Lose!";
+    }
+}
+
+// button events
+headsBtn.addEventListener("click", function() {
+    playGame("Heads");
+});
+
+tailsBtn.addEventListener("click", function() {
+    playGame("Tails");
+});
+</script>
+
+</body>
+</html>

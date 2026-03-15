@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Form</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <form>
+            <h2> Student Admission Form</h2>
+            <fieldset>
+                <legend> Personal Details</legend>
+            
+
+                <label> Full name :</label> 
+                <input type="text" autofocus placeholder="Enter full name" required>
+
+
+                <label> Email :</label>
+                <input type="email" autofocus placeholder="sepgh3425@gmail.com" required>
+
+
+                <label> Mobile Number:</label>
+                <input type="tel" autofocus patterm="[0-9]{10}" placeholder="enter 10-digit number" required >
+
+                <label>Date of Birth:</label>
+                <input type="date">
+
+                <label> Age:</label>
+                <input type="number" min="17" max="60">
+            </fieldset>
+
+            <fieldset>
+                <legend> Acadamic details</legend>
+
+                <label>Course:</label>
+                <select required>
+                    <option value="" > select</option>
+                    <option> B.Tech</option>
+                    <option>BCA</option>
+                    <option> MBA</option>
+                    <option> M.Tech</option>
+                </select>
+
+                <label> Branch :</label>
+                <input type="text" list="branches" autofocus>
+                <datalist id="branches">
+                    <option> CSE</option>
+                    <option> AIDS</option>
+                    <option> ECE</option>
+                    <option> Arts & ScienceS</option>
+                </datalist>
+
+                <label> Percentage:</label>
+                <input type="range" min="40" max="99">
+            </fieldset>
+
+            <fieldset>
+                <legend> Preferences</legend>
+                <label> Gender: </label>
+                <input type="radio" name="Gender"> Female
+                <input type="radio" name="Gender"> Male
+                <br>
+                <hr>
+                <label>Languages Known:</label>
+                <input type="checkbox"> Telugu
+                <input type="checkbox"> Hindi
+                <input type="checkbox"> English
+                <input type="checkbox"> Tamil
+                <input type="checkbox"> Kannada
+                <br>
+                <hr>
+                <label>Upload Photo:</label>
+                <input type="file">
+
+                <label>Comments</label>
+                <textarea row="5"></textarea>
+
+            </fieldset>
+            <button>Submit</button>
+            <button>Cancel</button>
+        </form>
+    </body>
+</html>

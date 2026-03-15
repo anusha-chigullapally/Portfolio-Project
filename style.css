@@ -1,0 +1,26 @@
+
+
+#bodyBack{
+    background-image: url("nature.jpg");
+    min-height:100vh;
+    background-repeat: no repeat;
+    background-size:cover;
+    margin:auto;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:start;
+} 
+#text{
+    height:25vh;
+    max-width:95vw;
+    background-color:transparent;
+    border-radius:35px;
+    text-align: center;
+    margin:auto;
+    padding:15px;
+    margin:15px;
+    box-shadow: 15px 10px 25px black;
+    display:flex;
+    text-align:center;
+}

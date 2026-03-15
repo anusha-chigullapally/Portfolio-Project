@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array Methods</title>
+    </head>
+    <body>
+        <script>
+        // map method
+            let list=[12,20,30];
+            let result=list.map((num)=>
+        {
+            return num+10;
+        });
+        console.log(result);
+        let list2=[12,7,13,17,5];
+        let res=list2.map((num2)=>{
+            return num2*2;
+        });
+        console.log(res);
+        //extract prices from products
+        let prdt=
+        [
+               { name:"pen",price:10},
+               {name:"book",price:20},
+               {name:"bag",price:30}                   
+        ];
+        let prices=prdt.map((p)=>p.price);
+        console.log(prices);
+
+         let names=prdt.map((n)=>n.name.toUpperCase());
+        console.log(names);
+        
+        let marks = [35,45,56,78];
+        let gmarks = marks.map((mark)=> mark+5);
+        console.log(gmarks);
+        //filter method == generates an array and finds the list based on the given conditions
+        let nums = [1,2,3,4,5,6,7,8,9,10]
+        let even = nums.filter((n)=> n%2===0);
+        console.log(even);
+         //outputs only numbers greater than 30
+        let big = [23,56,34,78,12,89,46];
+        let num = big.filter((n)=>n>30);
+        console.log(num);
+
+        let prod = products.filter((p) => p.price>100).map(p=>p.name);
+        console.log(prod);
+         //sum of array elements using reduce
+         let arr = [12, 34, 56];
+         let sum = arr.reduce((num,sum) => sum+num,0);
+         console.log(sum);
+
+         //finishing man no. using reduce
+         let max = arr.reduce((num,max) =>
+         num>max?num:max,arr[0]);
+         console.log(max);
+
+
+        </script>
+    </body>
+</html>

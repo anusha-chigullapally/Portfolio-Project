@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | Anusha</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{
+background:#0f172a;
+color:white;
+}
+
+/* SECTION DESIGN */
+.section{
+width:85%;
+margin:60px auto;
+padding:30px;
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+backdrop-filter:blur(10px);
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h2{
+color:#06b6d4;
+margin-bottom:20px;
+}
+
+/* CAREER OBJECTIVE */
+.objective{
+line-height:1.8;
+}
+
+/* SKILLS */
+.skills{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.skill-box{
+flex:1;
+}
+
+.skill{
+background:#1e293b;
+padding:10px 18px;
+margin:10px 0;
+border-radius:8px;
+transition:.3s;
+}
+
+.skill:hover{
+background:linear-gradient(45deg,#06b6d4,#9333ea);
+transform:translateX(8px);
+}
+
+/* EDUCATION */
+.edu-item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1e293b;
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+transition:.3s;
+}
+
+.edu-item:hover{
+transform:scale(1.03);
+}
+
+.edu-left{
+max-width:70%;
+}
+
+.edu-item img{
+width:120px;
+height:60px;
+object-fit:contain;
+background:white;
+padding:5px;
+border-radius:8px;
+}
+
+/* HOBBIES */
+.hobbies span{
+background:#1e293b;
+padding:10px 20px;
+margin:10px;
+display:inline-block;
+border-radius:20px;
+transition:.3s;
+}
+
+.hobbies span:hover{
+background:#06b6d4;
+}
+
+/* PROJECTS */
+.project{
+background:#1e293b;
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+background:linear-gradient(45deg,#06b6d4,#9333ea);
+}
+
+/* ACHIEVEMENTS & LANGUAGES */
+.list{
+line-height:2;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.edu-item{
+flex-direction:column;
+text-align:center;
+gap:15px;
+}
+
+.edu-left{
+max-width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CAREER OBJECTIVE -->
+<div class="section">
+<h2>Career Objective</h2>
+<p class="objective">
+Passionate and self-motivated Computer Science student with strong skills in Java, Web Development, and problem solving.
+Seeking an opportunity to apply my technical knowledge in a growth-oriented organization and build innovative real-world applications.
+</p>
+</div>
+
+<!-- SKILLS -->
+<div class="section">
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill-box">
+<h3>💻 Technical Skills</h3>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Bootstrap</div>
+<div class="skill">Java</div>
+</div>
+
+<div class="skill-box">
+<h3>🧠 Other Skills</h3>
+<div class="skill">Problem Solving</div>
+<div class="skill">Communication</div>
+<div class="skill">Teamwork</div>
+<div class="skill">Time Management</div>
+</div>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+<div class="section">
+<h2>Education</h2>
+
+<div class="edu-item">
+<div class="edu-left">
+<h3>B.Tech – Computer Science</h3>
+<p>KLH University      Year : 2025 - 2029</p>
+</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/69/KLH_Logo.png">
+</div>
+
+<div class="edu-item">
+<div class="edu-left">
+<h3>Intermediate</h3>
+<p>Sri Chaitanya Junior College</p>
+</div>
+<img src="https://play-lh.googleusercontent.com/hrbZxpBovIdzhkhwdDN-c1vu3qEAYFZHoCiL-lSgZzGeqOMODgvaJWH1ysnrPlgPtmo">
+</div>
+
+<div class="edu-item">
+<div class="edu-left">
+<h3>SSC</h3>
+<p>St. Adams High School</p>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ-d8OIfKs5DuHYsFDmgbY7Cua-kKofZeHgw&s">
+</div>
+
+</div>
+
+<!-- HOBBIES -->
+<div class="section">
+<h2>Hobbies</h2>
+<div class="hobbies">
+<span>Coding</span>
+<span>UI Designing</span>
+<span>Learning New Technologies</span>
+<span>Listening to Music</span>
+</div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Tourism Website</h3>
+<p>Responsive tourism website with modern UI and animations.</p>
+</div>
+
+<div class="project">
+<h3>Personal Portfolio</h3>
+<p>Interactive developer portfolio with scroll effects and hover animations.</p>
+</div>
+
+</div>
+
+<!-- ACHIEVEMENTS -->
+<div class="section">
+<h2>Achievements</h2>
+<div class="list">
+🏆 50 Days Coding Streak – CodeChef <br>
+🏆 Solved 300+ DSA Problems <br>
+🏆 Active LinkedIn Contributor
+</div>
+</div>
+
+<!-- LANGUAGES -->
+<div class="section">
+<h2>Languages Known</h2>
+<div class="list">
+English <br>
+Telugu <br>
+Hindi
+</div>
+</div>
+
+<script>
+const sections=document.querySelectorAll(".section");
+
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+if(window.scrollY>sec.offsetTop-400){
+sec.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>

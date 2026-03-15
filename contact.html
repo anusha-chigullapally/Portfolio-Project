@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* 🌟 PAGE TITLE */
+.title{
+text-align:center;
+padding:60px 20px 20px;
+animation:fadeDown 1s ease;
+}
+
+.title h1{
+font-size:42px;
+}
+
+/* 🧊 MAIN CONTAINER */
+.contact-container{
+width:85%;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+padding:40px 0;
+}
+
+/* GLASS CARD */
+.card{
+flex:1;
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+animation:fadeUp 1.2s ease;
+}
+
+/* CONTACT INFO */
+.info p{
+margin:15px 0;
+font-size:15px;
+}
+
+/* SOCIAL ICONS */
+.social a{
+display:inline-block;
+margin:10px;
+width:45px;
+height:45px;
+line-height:45px;
+text-align:center;
+border-radius:50%;
+background:rgba(255,255,255,0.1);
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.social a:hover{
+background:linear-gradient(45deg,#00dbde,#fc00ff);
+transform:scale(1.1);
+}
+
+/* FORM */
+form input, form textarea{
+width:100%;
+padding:12px;
+margin:12px 0;
+border:none;
+border-radius:10px;
+outline:none;
+background:rgba(255,255,255,0.1);
+color:white;
+}
+
+form input:focus, form textarea:focus{
+background:rgba(255,255,255,0.2);
+}
+
+/* BUTTON */
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#00dbde,#fc00ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown{
+from{opacity:0; transform:translateY(-40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.contact-container{
+flex-direction:column;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="title">
+<h1>Contact Me</h1>
+<p>Let's build something amazing together 🚀</p>
+</div>
+
+<div class="contact-container">
+
+<!-- 📌 LEFT SIDE -->
+<div class="card info">
+
+<h2>Get in Touch</h2>
+
+<p>📍 Location : Andhra Pradesh, India</p>
+<p>📧 Email : anusha@email.com</p>
+
+<div class="social">
+<a href="#">🌐</a>
+<a href="#">💼</a>
+<a href="#">🐱</a>
+<a href="#">📷</a>
+</div>
+
+</div>
+
+<!-- 📌 RIGHT SIDE -->
+<div class="card">
+
+<h2>Send Message</h2>
+
+<form onsubmit="showMessage(event)">
+
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="success" style="display:none; margin-top:15px; color:#00ffcc;">
+Message sent successfully ✅
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function showMessage(e){
+e.preventDefault();
+document.getElementById("success").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
